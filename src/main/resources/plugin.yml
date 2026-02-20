@@ -1,0 +1,15 @@
+name: MCGuiMap
+version: 1.0
+main: com.mcadmingui.mcguimap.MCGuiMap
+api-version: 1.21
+description: Admin GUI for Minecraft server management
+author: Sdaminer
+commands:
+  adminmap:
+    description: Open admin GUI
+    permission: mcguimap.admin
+    usage: /adminmap
+permissions:
+  mcguimap.admin:
+    description: Allows access to admin GUI
+    default: op
