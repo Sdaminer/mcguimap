@@ -1,3 +1,4 @@
+[![MCAdminGUI](https://img.shields.io/hangar/dt/MCAdminGUI?link=https%3A%2F%2Fhangar.papermc.io%2FSdaminer%2FMCAdminGUI&style=for-the-badge)](https://hangar.papermc.io/Sdaminer/MCAdminGUI)
 # MCGuiMap
 
 A Minecraft plugin that provides an admin GUI for server management. Admins can view player locations, see a map of the server, control players, and view structures. Compatible with Geyser for Bedrock clients.
